@@ -1,0 +1,27 @@
+{
+  "name": "support-ticket-api",
+  "version": "1.0.0",
+  "description": "Support Ticket Management API - Backend for helpdesk system",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": ["helpdesk", "tickets", "api", "support"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "helmet": "^8.1.0",
+    "js-yaml": "^4.1.1",
+    "jsonpath-plus": "^10.4.0",
+    "jsonwebtoken": "^9.0.3",
+    "sqlite3": "^5.1.7",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
